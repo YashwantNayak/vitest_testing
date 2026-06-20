@@ -1,0 +1,11 @@
+Login: POST https://betaapi.emilo.in/api/auth/login
+
+Payload: {"username": "", "password": ""}
+
+Or
+
+{"email": "", "password": ""}
+
+Me api :
+
+GET  https://betaapi.emilo.in/api/auth/me
